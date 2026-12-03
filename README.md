@@ -66,8 +66,8 @@ module tb2;
         a = 1; b = 0; #10;
         a = 1; b = 1; #10;
 
-        #10 $finish;
-#10;
+        
+
     end
 
 endmodule
